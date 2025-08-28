@@ -1,0 +1,10 @@
+# --- requirements.txt (versão estável) ---
+
+opencv-python-headless==4.9.0.80
+deepface==0.0.92
+numpy==1.26.4
+pandas==2.2.2
+
+# Versão do TensorFlow estável e compatível com o ecossistema DeepFace.
+# Suporta Python 3.11 e resolve os conflitos com Keras.
+tensorflow==2.11.0

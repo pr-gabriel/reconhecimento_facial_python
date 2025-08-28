@@ -1,0 +1,30 @@
+# Arquivos de Cache e Bytecode do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Diretórios de Ambiente Virtual
+# (coloque o nome da pasta que você usa para seu venv)
+venv/
+.venv/
+env/
+.env/
+env.bak/
+.env.bak/
+
+# Como seus arquivos parecem estar na raiz, vamos adicionar os nomes
+# das pastas de um ambiente virtual do Windows diretamente
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+tcl/
+
+# Arquivos de banco de dados
+*.sqlite3
+*.db
+
+# Outros
+.vscode/
+.idea/
+*.log
